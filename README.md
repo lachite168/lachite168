@@ -1,16 +1,18 @@
-## Hi there 👋
+## lachite168
 
-<!--
-**lachite168/lachite168** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ラカイト
+大学生
 
-Here are some ideas to get you started:
+traP所属 [@traPtitech](https://github.com/traPtitech) [@traP-jp](https://github.com/trap-jp/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[traPtitech/traQ_S-UI](https://github.com/traPtitech/traQ_S-UI) - フロントエンド
+[traPtitech/rucQ-UI](https://github.com/traPtitech/rucQ-UI) - フロントエンド
+
+## すきなもの
+
+Rust / ずっと真夜中でいいのに。 / エレキギター
+
+## さわってみたもの
+
+Python / JavaScript / C / C++ / TypeScript / Go / Rust
+Unity / Vue.js / React / Echo (Go) / Axum (Rust)
