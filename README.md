@@ -1,7 +1,6 @@
 ## Lachite [@lachite168](https://github.com/lachite168)
 
-ラカイト
-大学生
+ラカイト - 大学生
 
 traP所属 ([@traPtitech](https://github.com/traPtitech) [@traP-jp](https://github.com/trap-jp/))
 
