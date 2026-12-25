@@ -1,4 +1,4 @@
-## lachite168
+## Lachite [@lachite168](https://github.com/lachite168)
 
 ラカイト
 大学生
